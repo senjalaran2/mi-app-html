@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acerca de Mí</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            text-align: center;
+            animation: fadeIn 2s;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: block;
+            border: 3px solid white;
+            animation: bounce 2s infinite;
+        }
+        
+        .info-section {
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 10px;
+        }
+        
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 5px;
+        }
+        
+        .contact-form button {
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Acerca de Mí</h1>
+        
+        <div class="profile-img" style="background: #ddd; display: flex; align-items: center; justify-content: center;">
+            <span>Tu Foto</span>
+        </div>
+        
+        <div class="info-section">
+            <h2>Información Personal</h2>
+            <p><strong>Nombre:</strong> [Tu Nombre]</p>
+            <p><strong>Edad:</strong> [Tu Edad]</p>
+            <p><strong>Carrera:</strong> [Tu Carrera]</p>
+            <p><strong>Intereses:</strong> Programación, Tecnología, Diseño</p>
+        </div>
+        
+        <div class="info-section">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Desarrollo con App Inventor</li>
+                <li>HTML/CSS/JavaScript</li>
+                <li>Diseño de Interfaces</li>
+                <li>Integración de APIs</li>
+            </ul>
+        </div>
+        
+        <div class="info-section">
+            <h2>Contacto</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Nombre" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Mensaje" rows="4" required></textarea>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Mensaje enviado! (Esto es una demostración)');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
